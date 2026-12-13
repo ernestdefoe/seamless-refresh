@@ -55,10 +55,11 @@ There are none. Enable it and you're done.
 
 ```bash
 composer require ernestdefoe/seamless-refresh
+php flarum extension:enable ernestdefoe-seamless-refresh
 php flarum cache:clear
 ```
 
-Then enable **Seamless Refresh** in the admin panel.
+You can also enable **Seamless Refresh** in the admin panel instead of the second command.
 
 ## Updating
 
